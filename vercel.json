@@ -1,0 +1,22 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "functions": {
+    "src/app/api/health/chrome/route.ts": {
+      "maxDuration": 10
+    },
+    "src/app/api/attachments/upload/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/parse/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/send/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/send/batch/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
